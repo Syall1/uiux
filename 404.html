@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Caveat:wght@500;700&family=Space+Mono:wght@400;700&family=Silkscreen:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<title>404 — Halaman Tidak Ditemukan · Ninetify</title>
+<style>
+  .hero-404{min-height:72vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;padding:40px 20px}
+  .glitch-404{font-family:Silkscreen,'Space Mono',monospace;font-size:clamp(80px,22vw,180px);line-height:1;color:var(--pink);position:relative;display:inline-block;animation:glitch404 2s steps(2) infinite}
+  @keyframes glitch404{
+    0%  {text-shadow:-4px 0 var(--blue),4px 0 var(--yellow)}
+    40% {text-shadow: 4px 2px var(--blue),-4px -2px var(--yellow)}
+    60% {text-shadow:-3px -2px var(--green),3px 2px var(--orange)}
+    100%{text-shadow:-4px 0 var(--blue),4px 0 var(--yellow)}
+  }
+  .title-404{border-color:var(--pink)!important;animation:wob 6s ease-in-out infinite,hue404 8s linear infinite!important}
+  @keyframes hue404{
+    0%,100%{border-color:var(--pink)}
+    33%{border-color:var(--blue)}
+    66%{border-color:var(--orange)}
+  }
+  .err-code{font-size:12px;letter-spacing:.2em;color:var(--mut);font-family:'Space Mono',monospace;text-transform:uppercase;margin-bottom:8px}
+  .err-msg{font-size:clamp(18px,3vw,26px);margin:14px auto;max-width:480px;line-height:1.4}
+  .err-hint{font-family:Caveat,cursive;font-size:clamp(20px,2.8vw,28px);color:var(--mut);margin:4px 0 24px}
+  .suggestions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:8px}
+  .ghost{font-size:70px;animation:bob 2.5s ease-in-out infinite;display:inline-block;filter:drop-shadow(0 8px 0 var(--pink))}
+  @keyframes ghostFloat{50%{transform:translateY(-12px) rotate(-5deg)}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="mono" href="index.html">★ Home</a>
+  <a class="mono" href="anggota.html">Anggota</a>
+  <a class="mono" href="karya.html">Karya</a>
+  <span class="sp"></span>
+  <a class="mono btn" href="anggota.html">♥ Tim Kami</a>
+</nav>
+
+<div class="tape"></div>
+
+<main class="wrap hero-404">
+  <div class="ghost">👻</div>
+  <span class="mono err-code">+ Error 404 · Page Not Found</span>
+
+  <div class="title title-404">
+    <div class="glitch-404">404</div>
+  </div>
+
+  <h2 class="err-msg">Ups! Halaman yang kamu cari<br>tidak ada di sini 🔍</h2>
+  <p class="err-hint">mungkin URL-nya salah, atau halaman sudah dipindah…</p>
+
+  <div class="suggestions">
+    <a class="cta mono" href="index.html">← Kembali ke Beranda</a>
+    <a class="cta alt mono" href="karya.html">Lihat Karya</a>
+    <a class="cta alt mono" href="anggota.html">Tim Kami</a>
+  </div>
+</main>
+
+<div class="tape"></div>
+
+<footer>
+  <div class="hand" style="font-size:28px">Ninetify · Kelompok 9</div>
+  <div class="mono" style="color:var(--mut);margin-top:6px">Mata kuliah UI/UX · 2026</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

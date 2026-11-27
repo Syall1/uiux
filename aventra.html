@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Caveat:wght@500;700&family=Space+Mono:wght@400;700&family=Silkscreen:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<title>Prototype AVENTRA — Ninetify</title>
+</head>
+<body>
+<nav>
+  <a class="mono" href="index.html">★ Home</a>
+  <a class="mono" href="anggota.html">Anggota</a>
+  <a class="mono on" href="karya.html">Karya</a>
+  <span class="sp"></span>
+  <a class="mono btn" href="anggota.html">♥ Tim Kami</a>
+</nav>
+
+<header class="wrap phead">
+  <span class="mono" style="color:var(--mut)">+ Tema 01 · Industri · Output Desain</span>
+  <h1>AVENTRA <span class="hand" style="font-size:.6em;color:var(--green)">prototype</span></h1>
+  <p>Prototype interaktif platform smart tourism untuk informasi medan dan akses setelah parkir di wisata alam Kota Batu. Coba langsung di bawah ini.</p>
+</header>
+<main class="wrap split" id="split">
+  <div class="frame">
+    <div class="fbar"><i style="background:var(--pink)"></i><i style="background:var(--yellow)"></i><i style="background:var(--green)"></i><span class="mono">altharafly.github.io/aventra</span></div>
+    <iframe id="proto" src="https://altharafly.github.io/aventra/" title="Prototype AVENTRA" loading="lazy" allow="fullscreen"></iframe>
+  </div>
+  <aside class="side">
+    <div class="card"><span class="mono" style="color:var(--green)">● Prototype interaktif</span>
+      <div class="btnrow"><button class="cta mono" id="bFull">⛶ Layar penuh</button><a class="cta alt mono" href="https://altharafly.github.io/aventra/" target="_blank" rel="noopener">Tab baru ↗</a></div>
+    </div>
+    <div class="card"><h3>4 menu utama</h3>
+      <ul class="feat"><li><b>Home</b> cari &amp; filter destinasi</li><li><b>AI Route Guide</b> profil medan &amp; jalur</li><li><b>For You</b> rekomendasi sesuai preferensi</li><li><b>Dashboard</b> ringkasan kondisi destinasi</li></ul>
+    </div>
+    <div class="card"><h3>Masalah yang dijawab</h3><p>Wisatawan sulit membayangkan tanjakan, kelokan, permukaan jalan, dan jarak jalan kaki setelah parkir sebelum berangkat.</p>
+      <a class="lnk mono" href="proposal-industri.html">Baca paper proposal →</a></div>
+  </aside>
+</main>
+<section class="wrap" style="margin-top:36px">
+  <h2 class="sec">Cuplikan layar</h2>
+  <div class="gal">
+    <figure><img src="img-splash.jpg" alt="Splash"><figcaption class="mono">Splash</figcaption></figure>
+    <figure><img src="img-signup.jpg" alt="Sign up"><figcaption class="mono">Sign up</figcaption></figure>
+    <figure><img src="img-home.jpg" alt="Home"><figcaption class="mono">Home</figcaption></figure>
+    <figure><img src="img-detail.jpg" alt="Detail"><figcaption class="mono">Detail destinasi</figcaption></figure>
+  </div>
+</section>
+<footer>
+  <div class="hand" style="font-size:28px">Ninetify · Kelompok 9</div>
+  <div class="mono" style="color:var(--mut);margin-top:6px">Mata kuliah UI/UX · 2026</div>
+</footer>
+<script src="script.js"></script>
+<script>
+document.getElementById("bFull").onclick=()=>document.getElementById("proto").requestFullscreen();
+</script>
+</body>
+</html>

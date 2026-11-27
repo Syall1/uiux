@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Caveat:wght@500;700&family=Space+Mono:wght@400;700&family=Silkscreen:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<title>Karya — Ninetify</title>
+</head>
+<body>
+<nav>
+  <a class="mono " href="index.html">★ Home</a>
+  <a class="mono " href="anggota.html">Anggota</a>
+  <a class="mono on" href="karya.html">Karya</a>
+  <span class="sp"></span>
+  <a class="mono btn" href="anggota.html">♥ Tim Kami</a>
+</nav>
+<header class="wrap phead">
+  <span class="mono" style="color:var(--mut)">+ 2 tema · 4 output</span>
+  <h1>Karya Kami</h1>
+  <p>Pilih tema tugas untuk melihat desain dan paper proposalnya.</p>
+</header>
+
+<main class="wrap">
+  <div class="tabs" role="tablist">
+    <button class="tab mono" role="tab" id="t-industri" aria-selected="true">+ Tema 01 · Industri</button>
+    <button class="tab edu mono" role="tab" id="t-pendidikan" aria-selected="false">+ Tema 02 · Pendidikan</button>
+  </div>
+
+  <section class="panel ind" id="p-industri" role="tabpanel">
+    <span class="mono">● UI/UX · Industri</span>
+    <h2>AVENTRA</h2>
+    <p>Platform smart tourism untuk informasi karakteristik medan dan akses setelah parkir di wisata alam Kota Batu.</p>
+    <div class="grid">
+      <div class="o">
+        <span class="st mono">Tersedia</span>
+        <h3>Output Desain</h3>
+        <p>Prototype interaktif AVENTRA yang bisa langsung dicoba.</p>
+        <a class="lnk mono" href="aventra.html">Lihat prototype →</a>
+      </div>
+      <div class="o">
+        <span class="st mono">Tersedia</span>
+        <h3>Paper Proposal</h3>
+        <p>Proposal lengkap: riset, analisis, rancangan, dan lampiran. Bisa dibaca atau diunduh.</p>
+        <a class="lnk mono" href="proposal-industri.html">Baca &amp; download →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel edu" id="p-pendidikan" role="tabpanel" hidden>
+    <span class="mono">● UI/UX · Pendidikan</span>
+    <h2>Tema Pendidikan</h2>
+    <p>🚧 Under construction. Desain dan paper proposal tema ini sedang dikerjakan.</p>
+    <div class="grid">
+      <div class="o"><span class="st wip mono">Under construction</span><h3>Output Desain</h3><p>Segera hadir.</p><span class="lnk off mono">Belum tersedia</span></div>
+      <div class="o"><span class="st wip mono">Under construction</span><h3>Paper Proposal</h3><p>Segera hadir.</p><span class="lnk off mono">Belum tersedia</span></div>
+    </div>
+    <p style="margin:22px 0 0"><a class="lnk mono" href="pendidikan.html">Lihat halaman pendidikan →</a></p>
+  </section>
+</main>
+<footer>
+  <div class="hand" style="font-size:28px">Ninetify · Kelompok 9</div>
+  <div class="mono" style="color:var(--mut);margin-top:6px">Mata kuliah UI/UX · 2026</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
